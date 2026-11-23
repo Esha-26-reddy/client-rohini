@@ -40,7 +40,7 @@ export default function Gallery() {
               <Reveal key={g.alt} delay={(i % 3) * 100}>
                 <button
                   type="button"
-                  className="g-item"
+                  className={`g-item ${i === 1 ? 'g-item-center' : ''}`}
                   onClick={() => setOpen(i)}
                   aria-label={`Open ${g.alt}`}
                 >

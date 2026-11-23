@@ -38,7 +38,7 @@ export const VALUES = [
 ];
 
 export const TESTIMONIALS = [
-  { initials: 'PS', name: 'Priya S.', tag: 'Occasion Makeup', color: '#c3a262', text: 'Rohini tai did my makeup beautifully for a family function. It looked natural and stayed fresh for hours. Everyone was asking who did my makeup!' },
+  { initials: 'PS', name: 'Priya S.', tag: 'Occasion Makeup', color: '#c3a262', text: 'Rohini did my makeup beautifully for a family function. It looked natural and stayed fresh for hours. Everyone was asking who did my makeup!' },
   { initials: 'NP', name: 'Neha P.', tag: 'Threading & Facial', color: '#b8877a', text: 'I always visit for threading and facial. The service is neat, comfortable, and very caring. She really pays attention to every small detail.' },
   { initials: 'KR', name: 'Komal R.', tag: 'Bridal Makeup', color: '#8a6d3b', text: 'My bridal look was exactly how I wanted. Soft, elegant, and perfect for photos. She understood my vision completely and made it even better.' },
 ];
